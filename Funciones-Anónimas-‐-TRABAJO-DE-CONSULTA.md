@@ -64,4 +64,10 @@ DESVENTAJAS
 1. No da puerta a la reutilización.
 2. Difíciles de encontrar el error en operaciones largas.
 
+COMPARACIÓN FUNCIONES ANÓNIMAS CONTRAS FUNCIONES NOMBRADAS
+Se utilizara el lenguaje SCALA para la comparación entre los dos tipos de funciones
+
+
+
+
  
