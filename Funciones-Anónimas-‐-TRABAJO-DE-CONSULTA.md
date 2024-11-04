@@ -6,6 +6,7 @@ Las funciones anónimas o también llamadas, en algunos lenguajes, como funcione
 Para la sintaxis en el lenguaje **SCALA** se escriben de la siguiente manera
 (parámetros) => operación 
 
+
 Nota
 => nos hace referencia de que trata de una función.
 "parámetros" Lo que enviamos a una función común, ya sea uno o mas enteros, una cadena, etc. 
@@ -25,8 +26,10 @@ Se utilizara el lenguaje **SCALA** para los ejemplos
 val RTA = (a: Int, b: Int) => a + b
 
 
-[!NOTE]
-Declaramos la variable "val RTA" ponemos el igual "=" y seguimos la sintaxis menciona anteriormente (a: Int, b: Int) = parámetros "a + b" = operación
+> [!NOTE]
+> Declaramos la variable "val RTA" ponemos el igual "=" y seguimos la sintaxis menciona anteriormente 
+(a: Int, b: Int) = parámetros 
+"a + b" = operación
 
 
 ### Resta de dos números
