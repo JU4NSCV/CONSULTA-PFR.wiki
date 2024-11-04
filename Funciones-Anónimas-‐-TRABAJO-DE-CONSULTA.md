@@ -4,12 +4,12 @@ Las funciones anónimas o también llamadas, en algunos lenguajes, como funcione
 
 ## COMO ESCRIBIRLAS - SINTAXIS
 Para la sintaxis en el lenguaje **SCALA** se escriben de la siguiente manera
-(parámetros) => operación 
+**(parámetros) => operación** 
 
 
-Nota
-=> nos hace referencia de que trata de una función.
-"parámetros" Lo que enviamos a una función común, ya sea uno o mas enteros, una cadena, etc. 
+> [!NOTE]
+> => nos hace referencia de que trata de una función /
+"parámetros" Lo que enviamos a una función común, ya sea uno o mas enteros, una cadena, etc /
 "operación" Lo que va a hacer u devolver la función.
 
 ## CARACTERÍSTICAS
@@ -22,38 +22,36 @@ Nota
 Se utilizara el lenguaje **SCALA** para los ejemplos
 
 ### Suma de dos números
-
+```Scala
 val RTA = (a: Int, b: Int) => a + b
-
+```
 
 > [!NOTE]
-> Declaramos la variable "val RTA" ponemos el igual "=" y seguimos la sintaxis menciona anteriormente 
-(a: Int, b: Int) = parámetros 
-"a + b" = operación
+>Declaramos la variable "val RTA" ponemos el igual "=" y seguimos la sintaxis menciona anteriormente / (a: Int, b: Int) = parámetros /"a + b" = operación /
 
 
 ### Resta de dos números
-
+```Scala
 val RTA = (a: Int, b: Int) => a - b
-
-[!NOTE]
-(a: Int, b: Int) = parámetros
+```
+>[!NOTE]
+> (a: Int, b: Int) = parámetros /
 "a - b" = operación
 
 ### Multiplicación de dos números
-
+```Scala
 val RTA = (a: Int, b: Int) => a * b
-
-[!NOTE]
-(a: Int, b: Int) = parámetros
+```
+> [!NOTE]
+> (a: Int, b: Int) = parámetros /
 "a * b" = operación
 
 ### División de dos números
-
+```Scala
 val RTA = (a: Double, b: Double) => a / b
-
-[!NOTE]
-(a: Double, b: Double) = parámetros
+```
+> [!NOTE]
+> (a: Double, b: Double) = parámetros /
 "a / b" = operación
 
 ## VENATAJAS
