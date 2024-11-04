@@ -84,4 +84,3 @@ def Sum (a: Int) = (1 to a).sum
 ```Scala
 val RTA = (a: Int) => (1 to a).sum
 ```
- 
