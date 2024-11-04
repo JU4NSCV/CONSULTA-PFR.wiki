@@ -24,10 +24,10 @@ Se utilizara el lenguaje **SCALA** para los ejemplos
 
 val RTA = (a: Int, b: Int) => a + b
 
+
 [!NOTE]
-Declaramos la variable "val RTA" ponemos el igual "=" y seguimos la sintaxis menciona anteriormente
-(a: Int, b: Int) = parámetros
-"a + b" = operación
+Declaramos la variable "val RTA" ponemos el igual "=" y seguimos la sintaxis menciona anteriormente (a: Int, b: Int) = parámetros "a + b" = operación
+
 
 ### Resta de dos números
 
